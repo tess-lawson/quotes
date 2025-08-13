@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Quote Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-top">
+                <h1>Random Quote Generator</h1>
+                <button id="theme-btn" class="theme-button" title="Switch to Dark Mode">
+                    🌙
+                </button>
+            </div>
+            <div class="stats">
+                <span id="quote-counter">Generated: 0</span>
+                <span id="favorite-count">Favorites: 0</span>
+            </div>
+        </header>
+        
+        <main class="quote-container">
+            <!-- Categories Section -->
+            <div class="categories-section">
+                <h3>Categories</h3>
+                <div class="category-buttons">
+                    <button class="category-btn active" data-category="all">All Quotes</button>
+                    <button class="category-btn" data-category="motivation">Motivation</button>
+                    <button class="category-btn" data-category="success">Success</button>
+                    <button class="category-btn" data-category="wisdom">Wisdom</button>
+                    <button class="category-btn" data-category="life">Life</button>
+                    <button class="category-btn" data-category="happiness">Happiness</button>
+                </div>
+            </div>
+            
+            <div class="quote-box">
+                <blockquote id="quote-text">
+                    <p>"Click the button below to generate a random quote!"</p>
+                </blockquote>
+                <cite id="quote-author">- Get Started</cite>
+            </div>
+            
+            <div class="controls">
+                <button id="generate-btn" class="generate-button">
+                    <span class="button-text">Generate Quote</span>
+                    <span class="loading-spinner" style="display: none;">⟳</span>
+                </button>
+                
+                <div class="additional-controls">
+                    <button id="favorite-btn" class="favorite-button" title="Add to favorites">
+                        🤍
+                    </button>
+                    <button id="copy-btn" class="copy-button" title="Copy quote">
+                        📋 Copy
+                    </button>
+                    <button id="share-btn" class="share-button" title="Share quote">
+                        📤 Share
+                    </button>
+                </div>
+            </div>
+        </main>
+        
+        <!-- Quote History Section -->
+        <section class="history-section">
+            <h3>Quote History</h3>
+            <div id="history-container" class="history-container">
+                <p class="no-history">No quote history yet. Generate some quotes to see your history!</p>
+            </div>
+        </section>
+        
+        <footer>
+            <p>Made with ❤️ for inspiration</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
