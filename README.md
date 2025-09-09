@@ -1,5 +1,5 @@
-# Random Quote Generator
-
+# Beautiful Quote Generator !
+looks good
 A beautiful, modern web application that generates random inspirational quotes in your browser. Built with vanilla HTML, CSS, and JavaScript for simplicity and performance.
 
 ## ✨ Features
